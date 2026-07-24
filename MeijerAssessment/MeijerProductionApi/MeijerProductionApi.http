@@ -1,0 +1,6 @@
+@MeijerProductionApi_HostAddress = http://localhost:5094
+
+GET {{MeijerProductionApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
